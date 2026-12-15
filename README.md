@@ -33,3 +33,9 @@ python3 detect.py
 
 Darshangiri Goswami, Berlin. MSc Business Management and Cyber Security, GISMA.
 GitHub: https://github.com/darshan2209
+
+## Version 2
+
+Version 2 compares three detectors on noisy synthetic data: rule based scorer, isolation style detector and autoencoder style detector, both implemented in pure Python with no external dependencies. Results are in results_v2.json. Rule F1 0.9706, isolation style F1 0.9846, autoencoder style F1 0.9846. Synthetic data caveat: these scores show pipeline comparison only, not real world performance.
+
+Author links: ORCID https://orcid.org/0009-0003-3581-4303 , LinkedIn https://www.linkedin.com/in/darshangiri-goswami-033283213
